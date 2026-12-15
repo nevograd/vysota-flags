@@ -1,6 +1,7 @@
 {
   "flags": {},
   "links": {
-    "support_email": "visotaapp@gmail.com"
+    "support_email": "visotaapp@gmail.com",
+    "privacy_url": "https://github.com/nevograd/vysota-flags/blob/main/PRIVACY.md"
   }
 }
