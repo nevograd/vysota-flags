@@ -4,7 +4,7 @@
 
 # Политика конфиденциальности приложения «Высота»
 
-Действует с 14 декабря 2026 года.
+Действует с 24 декабря 2026 года.
 
 Приложение «Высота» (Altitude) показывает высоту над уровнем моря, карту и компас и записывает маршруты. Связаться с разработчиком можно по адресу visotaapp@gmail.com.
 
@@ -17,7 +17,7 @@
 
 ## Что хранится в телефоне
 
-В памяти приложения хранятся: журнал измерений (высота, время, координаты, названия точек), записанные и загруженные маршруты, фотографии к точкам, настройки, сохранённые участки карты и запись о последнем сбое приложения, если он был. Другим приложениям эти данные недоступны. Системное резервное копирование для приложения выключено, поэтому в облачную копию телефона эти данные не попадают.
+В памяти приложения хранятся: журнал измерений (высота, время, координаты, названия точек), записанные и загруженные маршруты, фотографии к точкам, атмосферное давление за последние сутки, настройки, сохранённые участки карты и запись о последнем сбое приложения, если он был. Другим приложениям эти данные недоступны. Системное резервное копирование для приложения выключено, поэтому в облачную копию телефона эти данные не попадают.
 
 Удалить всё можно в любой момент: удалите приложение или сотрите его данные в настройках телефона. Отдельные записи, маршруты и фотографии удаляются в самом приложении.
 
@@ -61,7 +61,7 @@
 
 # Privacy policy of the Altitude app
 
-Effective from 14 December 2026.
+Effective from 24 December 2026.
 
 The Altitude app («Высота») shows your altitude above sea level, a map and a compass, and records routes. You can reach the developer at visotaapp@gmail.com.
 
@@ -74,7 +74,7 @@ The Altitude app («Высота») shows your altitude above sea level, a map a
 
 ## What is kept on the phone
 
-The app's own storage holds: the journal of measurements (altitude, time, coordinates, names of points), recorded and loaded routes, photos attached to points, settings, saved parts of the map and a record of the app's latest crash, if there was one. Other apps cannot read this data. The system backup is switched off for the app, so the data does not go into the phone's cloud backup.
+The app's own storage holds: the journal of measurements (altitude, time, coordinates, names of points), recorded and loaded routes, photos attached to points, the air pressure of the last day, settings, saved parts of the map and a record of the app's latest crash, if there was one. Other apps cannot read this data. The system backup is switched off for the app, so the data does not go into the phone's cloud backup.
 
 You can delete everything at any time: uninstall the app or clear its data in the phone's settings. Single entries, routes and photos are deleted in the app itself.
 
